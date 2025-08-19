@@ -1,0 +1,14 @@
+{
+    "users": [
+        {
+        "id": 1,
+        "name": "John Doe",
+        "email": "jhondoe@hotmail.com",
+        "password": "123456"},
+        {
+        "id": 2,
+        "name": "Jane Smith",
+        "email":"jane.smith@yahoo.com",
+        "password": "abcdef"}
+    ]
+}
